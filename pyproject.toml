@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools >= 77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "typerel"
+description = "Compare, match, and look up Python types at runtime."
+version = "0.1.0"
+dependencies = []
+requires-python = ">=3.15"
+license-files = ["LICENSE"]
+readme = "README.md"
+
+[[project.authors]]
+name = "Kai Tomotake"
+email = "kaitomotake@mail.rust-lang.jp"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.mypy]
+strict = true
